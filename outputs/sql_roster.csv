@@ -1,0 +1,4 @@
+company_name,expected,observed,pct_diff,severity
+Acme Corp,60,21,-65.0,High
+Blue Horizon,45,11,-75.55555555555556,High
+Pinecrest Foods,40,12,-70.0,High

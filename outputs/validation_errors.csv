@@ -1,0 +1,13 @@
+row_id,field,error_reason
+7,email,Invalid or blocked email
+11,email,Invalid or blocked email
+14,email,Invalid or blocked email
+15,email,Invalid or blocked email
+21,email,Invalid or blocked email
+27,email,Invalid or blocked email
+34,email,Invalid or blocked email
+39,email,Invalid or blocked email
+45,email,Invalid or blocked email
+46,email,Invalid or blocked email
+49,email,Invalid or blocked email
+34,company_ein,Unable to infer company_ein
